@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VaPicha — Internet Banking</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem('vapicha-theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+    <style>
+      /* Preloader: the logo icon (no text), used before the app loads and while the session is checked. */
+      .vp-preloader { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: hsl(204 60% 98%); }
+      .dark .vp-preloader { background: hsl(218 52% 8%); }
+      .vp-preloader img { width: 64px; height: 64px; object-fit: contain; animation: vp-preloader-spin 2.4s linear infinite, vp-preloader-pulse 1.2s ease-in-out infinite alternate; }
+      .vp-preloader .vp-logo-dark { display: none; }
+      .dark .vp-preloader .vp-logo-light { display: none; }
+      .dark .vp-preloader .vp-logo-dark { display: block; }
+      @keyframes vp-preloader-spin { to { transform: rotate(360deg); } }
+      @keyframes vp-preloader-pulse { from { opacity: 0.55; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .vp-preloader img { animation: vp-preloader-pulse 1.2s ease-in-out infinite alternate; } }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="vp-preloader" role="status" aria-label="Loading">
+        <img class="vp-logo-light" src="/logo-icon-green.png" alt="" />
+        <img class="vp-logo-dark" src="/logo-icon-white.png" alt="" />
+      </div>
+    </div>
+    <script type="module" src="/main.tsx"></script>
+  </body>
+</html>

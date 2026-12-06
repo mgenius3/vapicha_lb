@@ -1,0 +1,12 @@
+import { makeHook } from './_client'
+export const useGetIbBills = makeHook('ib/getIbBills')
+export const useGetIbOverview = makeHook('ib/getIbOverview')
+export const useGetIbReceipt = makeHook('ib/getIbReceipt')
+export const useGetIbSession = makeHook('ib/getIbSession')
+export const useGetIbStatement = makeHook('ib/getIbStatement')
+export const useIbBeneficiaryAction = makeHook('ib/ibBeneficiaryAction')
+export const useIbBillAction = makeHook('ib/ibBillAction')
+export const useIbPaymentAction = makeHook('ib/ibPaymentAction')
+export const useIbSecurity = makeHook('ib/ibSecurity')
+export const useIbTransfer = makeHook('ib/ibTransfer')
+export const useListIbPayments = makeHook('ib/listIbPayments')
