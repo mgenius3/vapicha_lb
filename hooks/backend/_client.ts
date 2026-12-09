@@ -2,7 +2,7 @@
 import { useCallback, useRef, useState } from 'react'
 
 type Opts = { cachePolicy?: string }
-const API_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:3001'
+const API_URL = ''
 
 export function makeHook(path: string) {
   return function useBackend(_opts?: Opts) {
