@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/auth/:path*", "destination": "https://core-banking-api.vapicha.com/auth/:path*" },
+    { "source": "/api/:path*", "destination": "https://core-banking-api.vapicha.com/api/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
