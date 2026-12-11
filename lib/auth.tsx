@@ -27,7 +27,7 @@ type AuthContextValue = {
 export const UNAUTHORIZED_EVENT = 'vp:unauthorized'
 
 const AuthContext = createContext<AuthContextValue | null>(null)
-const API_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:3001'
+const API_URL = ''
 
 async function call(path: string, method: 'GET' | 'POST', body?: unknown) {
   const res = await fetch(`${API_URL}/auth/${path}`, {
